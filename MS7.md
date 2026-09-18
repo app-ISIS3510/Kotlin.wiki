@@ -30,7 +30,7 @@ The first build downloads Gradle and the project dependencies, so it may take se
 
 An Android APK is also provided for testing the prototype directly on a mobile device.
 
-APK: TBD
+APK: sha256:2d6031216a1d45be721ce18d3b14b9a6fc41080588d96b09c8f8edf14fc298be
 
 Since this is a debug build, Play Protect may warn that the developer is not recognized. Choose **Install anyway** to continue.
 
