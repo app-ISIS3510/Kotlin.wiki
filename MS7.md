@@ -33,9 +33,8 @@ An Android APK is also provided for testing the prototype directly on a mobile d
 
 APK: TBD
 
-The file is compressed as a `.zip`, so it must be extracted before installing. After downloading it, install the APK on an Android device and allow installation from unknown sources if the device requests permission. Android 7.0 (API 24) or higher is required.
-
 Since this is a debug build, Play Protect may warn that the developer is not recognized. Choose **Install anyway** to continue.
+
 
 ## Repository
 
