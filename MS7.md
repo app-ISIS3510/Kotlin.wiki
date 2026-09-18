@@ -30,7 +30,7 @@ The first build downloads Gradle and the project dependencies, so it may take se
 
 An Android APK is also provided for testing the prototype directly on a mobile device.
 
-APK: https://github.com/app-ISIS3510/Kotlin/releases/download/v1.0.0/ParkU-v1.0.0.apk
+APK: https://github.com/app-ISIS3510/Kotlin/releases/download/v1.0.0/ParkU-Kotlin.apk
 
 Since this is a debug build, Play Protect may warn that the developer is not recognized. Choose **Install anyway** to continue.
 
