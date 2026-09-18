@@ -10,16 +10,15 @@ The ParkU prototype can be executed in two ways depending on the available envir
 
 Clone the repository:
 
-```
 git clone https://github.com/app-ISIS3510/Kotlin.git
-```
+
 
 Open the `parku` folder in Android Studio and press **Run**, or build it from the command line:
 
-```
+
 cd Kotlin/parku
 ./gradlew installDebug
-```
+
 
 On Windows use `gradlew.bat installDebug`.
 
