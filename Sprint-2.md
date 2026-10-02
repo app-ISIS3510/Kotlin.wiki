@@ -1,4 +1,4 @@
-# MS7
+# Sprint 2
 
 ## Run Prototype
 
