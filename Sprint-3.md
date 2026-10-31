@@ -30,7 +30,7 @@ The first build downloads Gradle and the project dependencies, so it may take se
 
 An Android APK is also provided for testing the prototype directly on a mobile device.
 
-APK: https://github.com/app-ISIS3510/Kotlin/releases/tag/APK2
+APK: hhttps://github.com/app-ISIS3510/Kotlin/releases/tag/APK3
 
 Since this is a debug build, Play Protect may warn that the developer is not recognized. Choose **Install anyway** to continue.
 
